@@ -21,13 +21,20 @@
 </p>
 
 ---
-# 🌐 FULL STACK UNFOLDED
 
-### Your map to mastering the art of web development.
+<p align="center">
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/STATUS-ACTIVELY_LEARNING-8B7CF6?style=for-the-badge](https://img.shields.io/badge/STATUS-ACTIVELY_LEARNING-8B7CF6?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/LEVEL-BEGINNER_TO_ADVANCED-38BDF8?style=for-the-badge](https://img.shields.io/badge/LEVEL-BEGINNER_TO_ADVANCED-38BDF8?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/LEARNING-IN_PUBLIC-F472B6?style=for-the-badge](https://img.shields.io/badge/LEARNING-IN_PUBLIC-F472B6?style=for-the-badge)" /> \</p>
+![Status](https://img.shields.io/badge/STATUS-ACTIVELY_LEARNING-8B7CF6?style=for-the-badge)
+![Level](https://img.shields.io/badge/LEVEL-BEGINNER_TO_ADVANCED-38BDF8?style=for-the-badge)
+![Learning](https://img.shields.io/badge/LEARNING-IN_PUBLIC-F472B6?style=for-the-badge)
 
-\<p align="center">   \<b>Learn it. Build it. Break it. Understand it. Share it.\</b> \</p>
+</p>
+
+<p align="center">
+  <b>Learn it. Build it. Break it. Understand it. Share it.</b>
+</p>
+
+---
 
 ---
 
