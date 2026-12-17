@@ -1,10 +1,14 @@
+![Fullstack Unfolded - A developer coding in the mountains](./assets/img-new.webp)
+
+<h1 align="center">🌐 FULLSTACK UNFOLDED</h1>
+
+<h3 align="center">Your map to mastering the art of web development.</h3>
+
 <p align="center">
-  <img
-    src="./assets/web-dev-banner.webp"
-    alt="Fullstack Unfolded - Web Development Journey"
-    width="100%"
-  />
+  <i>Learn it. Build it. Break it. Understand it. Share it.</i>
 </p>
+
+---
 
 <h1 align="center">🌐 FULLSTACK UNFOLDED</h1>
 
