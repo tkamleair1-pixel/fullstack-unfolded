@@ -1,7 +1,9 @@
 <p align="center">
-  <img src="./assets/web-dev-banner.webp"
-       width="100%"
-       alt="A developer coding in the mountains at sunset" />
+  <img
+    src="./assets/web-dev-banner.webp"
+    alt="Fullstack Unfolded - Web Development Journey"
+    width="100%"
+  />
 </p>
 
 <h1 align="center">🌐 FULLSTACK UNFOLDED</h1>
