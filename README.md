@@ -4,22 +4,6 @@
 
 <h3 align="center">Your map to mastering the art of web development.</h3>
 
-<p align="center">
-  <i>Learn it. Build it. Break it. Understand it. Share it.</i>
-</p>
-
----
-
-<h1 align="center">🌐 FULLSTACK UNFOLDED</h1>
-
-<h3 align="center">
-  Your map to mastering the art of web development.
-</h3>
-
-<p align="center">
-  <i>Learn it. Build it. Break it. Understand it. Share it.</i>
-</p>
-
 ---
 
 <p align="center">
@@ -62,30 +46,6 @@ Whether you're writing your first line of HTML or exploring backend architecture
   <img src="https://img.shields.io/badge/CURRENT_STAGE-HTML-F472B6?style=for-the-badge" />
 </p>
 
-### 🎯 Journey Statistics
-
-| Metric | Progress |
-|---|---:|
-| Learning stages completed | 0 / 11 |
-| Technologies explored | 0 |
-| Projects completed | 0 |
-| Practice exercises completed | 0 |
-| Learning days documented | 0 |
-
-### 🗺️ Technology Progress
-
-| Technology | Progress | Status |
-|---|---:|---|
-| HTML | 0% | 🔄 In Progress |
-| CSS | 0% | ⏳ Upcoming |
-| JavaScript | 0% | ⏳ Upcoming |
-| Git & GitHub | 0% | ⏳ Upcoming |
-| React | 0% | ⏳ Upcoming |
-| Node.js & Express | 0% | ⏳ Upcoming |
-| Databases | 0% | ⏳ Upcoming |
-| Authentication & Security | 0% | ⏳ Upcoming |
-| Full Stack Development | 0% | ⏳ Upcoming |
-| Deployment | 0% | ⏳ Upcoming |
 
 ### 🏆 Milestones
 
@@ -100,15 +60,6 @@ Whether you're writing your first line of HTML or exploring backend architecture
 - [ ] Build a complete full-stack application
 - [ ] Deploy a full-stack project
 
-### 📅 Current Learning Focus
-
-**Currently learning:** HTML Fundamentals
-
-**Current goal:** Understand HTML structure, elements, attributes, forms and semantic HTML.
-
-**Next milestone:** Build my first personal profile webpage.
-
----
 
 <p align="center">
   <i>Every completed lesson is another step forward.</i>
